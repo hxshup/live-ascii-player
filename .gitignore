@@ -1,0 +1,21 @@
+# Local media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.flac
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor & Windows files
+.vscode/
+Thumbs.db
+desktop.ini
